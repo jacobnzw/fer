@@ -12,6 +12,7 @@ dependencies = [
     "jax[cuda13]>=0.8.0",
     "jaxlib>=0.8.0",
     "jupyterlab==4.3.4",
+    "marimo>=0.17.2",
     "matplotlib==3.10.0",
     "optax==0.2.4",
     "orbax-checkpoint==0.11.0",
